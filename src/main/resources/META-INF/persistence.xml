@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<persistence xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="http://java.sun.com/xml/ns/persistence http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd"
+             version="2.0" xmlns="http://java.sun.com/xml/ns/persistence">
+    <persistence-unit name="PERSON_PU" transaction-type="RESOURCE_LOCAL">
+        <class>org.example.entities.Personne</class>
+        <class>org.example.entities.Zimmer</class>
+        <class>org.example.entities.Bildung</class>
+      <!--  <properties>
+            &lt;!&ndash; Change this to access your own database. &ndash;&gt;
+            <property name="javax.persistence.jdbc.driver" value="com.mysql.jdbc.Driver" />
+            <property name="javax.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/test" />
+            <property name="javax.persistence.jdbc.user" value="test" />
+            <property name="javax.persistence.jdbc.password" value="password" />
+            <property name="eclipselink.ddl-generation" value="create-tables" />
+            &lt;!&ndash; property name="eclipselink.logging.level" value="FINE" /&ndash;&gt;
+            <property name="eclipselink.logging.level" value="off" />
+        </properties>-->
+    </persistence-unit>
+</persistence>

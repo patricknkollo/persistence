@@ -1,0 +1,1 @@
+insert into Zimmer(zimmer_nummer, gebaeude) values ('125', 'Friedrich-Wilhem-Heinrich')
