@@ -11,7 +11,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/TON_USER/TON_REPO.git'
+                git 'https://github.com/patricknkollo/persistence.git'
             }
         }
 
