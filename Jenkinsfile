@@ -20,6 +20,7 @@ pipeline {
                 dir('backend') {
                     sh 'mvn clean package -DskipTests'
                     sh 'mvn install'
+                    echo "the job's Build ID is ${BUILD_ID}"
                 }
             }
         }
