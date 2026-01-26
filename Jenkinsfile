@@ -19,6 +19,7 @@ pipeline {
             steps {
                 dir('backend') {
                     sh 'mvn clean package -DskipTests'
+                    sh 'mvn install'
                 }
             }
         }
