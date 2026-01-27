@@ -10,8 +10,8 @@ pipeline {
     stages {
         stage('Build Backend') {
             steps {
-                    sh 'mvn clean package -DskipTests'
-                    sh 'mvn install'
+                    bat 'mvn clean package -DskipTests'
+                    bat 'mvn install'
                     echo "the job's Build ID is ${BUILD_ID}"
             }
         }
@@ -19,8 +19,8 @@ pipeline {
 /*         stage('Build Frontend') {
             steps {
                 dir('frontend') {
-                    sh 'npm install'
-                    sh 'npm run build'
+                    bat 'npm install'
+                    bat 'npm run build'
                 }
             }
         } */
