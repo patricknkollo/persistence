@@ -8,17 +8,12 @@ pipeline {
     }
 
     stages {
-
-        stage('Checkout') {
-            steps {
-                git 'https://github.com/patricknkollo/persistence.git'
-            }
-        }
-
         stage('Build Backend') {
             steps {
                 dir('peristence') {
                     sh 'mvn clean package -DskipTests'
+                    sh 'mvn install'
+                    echo "the job's Build ID is ${BUILD_ID}"
                 }
             }
         }
