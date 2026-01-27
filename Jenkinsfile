@@ -17,7 +17,7 @@ pipeline {
 
         stage('Build Backend') {
             steps {
-                dir('backend') {
+                dir('peristence') {
                     sh 'mvn clean package -DskipTests'
                 }
             }
