@@ -10,22 +10,20 @@ pipeline {
     stages {
         stage('Build Backend') {
             steps {
-                dir('peristence') {
                     sh 'mvn clean package -DskipTests'
                     sh 'mvn install'
                     echo "the job's Build ID is ${BUILD_ID}"
-                }
             }
         }
 
-        stage('Build Frontend') {
+/*         stage('Build Frontend') {
             steps {
                 dir('frontend') {
                     sh 'npm install'
                     sh 'npm run build'
                 }
             }
-        }
+        } */
     }
 
     post {
