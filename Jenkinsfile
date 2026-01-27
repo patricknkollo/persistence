@@ -9,12 +9,6 @@ pipeline {
 
     stages {
 
-        stage('Checkout') {
-            steps {
-                git 'https://github.com/patricknkollo/persistence.git'
-            }
-        }
-
         stage('Build Backend') {
             steps {
                 dir('backend') {
